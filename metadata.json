@@ -1,0 +1,6 @@
+{
+  "name": "Kılıç ve Sancak",
+  "description": "Üç boyutlu taktiksel orta çağ savaş ve sefer oyunu. Orduna emir ver, atını sür, kılıcını ve yayını kullanarak kaleleri fethet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

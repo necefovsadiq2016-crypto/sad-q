@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0e0c0a;
+    color: #f3ece0;
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.panel-surface {
+  background: rgba(16, 13, 10, 0.86);
+  border: 1px solid rgba(206, 170, 104, 0.28);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+}
+
+.panel-subtle {
+  background: rgba(20, 16, 12, 0.78);
+  border: 1px solid rgba(206, 170, 104, 0.18);
+}
+
+.btn-gold {
+  background: linear-gradient(180deg, #c9a157 0%, #9b7332 100%);
+  color: #120e09;
+  border: 1px solid rgba(242, 212, 152, 0.55);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), filter 140ms ease;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.08);
+}
+
+.btn-gold:active {
+  transform: scale(0.98);
+}
+
+.btn-iron {
+  background: rgba(28, 24, 20, 0.88);
+  color: #efe6d5;
+  border: 1px solid rgba(206, 170, 104, 0.28);
+  transition: background-color 140ms ease, border-color 140ms ease, transform 140ms ease;
+}
+
+.btn-iron:hover {
+  background: rgba(46, 39, 32, 0.94);
+  border-color: rgba(218, 184, 118, 0.52);
+}
+
+.btn-iron:active {
+  transform: scale(0.98);
+}
